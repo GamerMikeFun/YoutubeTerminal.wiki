@@ -2,25 +2,25 @@
 
 #standar commands
 
-help
-whois
-whoami
-video
-social
-projects
-secret
-password
-history
-clear
-banner
-youtube
-github
+* help
+* whois
+* whoami
+* video
+* social
+* projects
+* secret
+* password
+* history
+* clear
+* banner
+* youtube
+* github
 
 ## blooper related commands
 
-bloopers
+* bloopers
 
 ### all bloopers
-speedrun4blooper1
-speedrun4blooper2
-scprpblooper1
+* speedrun4blooper1
+* speedrun4blooper2
+* scprpblooper1
