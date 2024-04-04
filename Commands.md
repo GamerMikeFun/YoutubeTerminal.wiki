@@ -6,6 +6,15 @@ help
 whois
 whoami
 video
+social
+projects
+secret
+password
+history
+clear
+banner
+youtube
+github
 
 ## blooper related commands
 
